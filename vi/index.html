@@ -186,7 +186,7 @@
           email: "shinestarbn1@gmail.com",
           dob: "21/02/2002",
         },
-        summary: `Full-stack Developer với 4 năm kinh nghiệm xây dựng sản phẩm EdTech ứng dụng AI, hệ thống ERP và thương mại điện tử. Hiện đang phát triển ứng dụng LLM cho giáo dục phổ thông (K-12): định tuyến nhiều nhà cung cấp LLM, tích hợp model tự host, kiểm soát đầu ra khi streaming, đánh giá prompt và các tính năng giọng nói (STT/TTS). Có kinh nghiệm tích hợp nền tảng bên ngoài (K12, Pancake, TikTok Shop, Shopify), xử lý luồng bất đồng bộ và tối ưu hiệu năng hệ thống.`,
+        summary: `Full-stack Developer với hơn 3,5 năm kinh nghiệm xây dựng sản phẩm EdTech ứng dụng AI, hệ thống ERP và thương mại điện tử. Hiện đang phát triển ứng dụng LLM cho giáo dục phổ thông (K-12): định tuyến nhiều nhà cung cấp LLM, tích hợp model tự host, kiểm soát đầu ra khi streaming, đánh giá prompt và các tính năng giọng nói (STT/TTS). Có kinh nghiệm tích hợp nền tảng bên ngoài (K12, Pancake, TikTok Shop, Shopify), xử lý luồng bất đồng bộ và tối ưu hiệu năng hệ thống.`,
         workExperience: [
           {
             jobTitle: "Full Stack Developer",
@@ -200,8 +200,8 @@
                 technologies:
                   "NestJS, ReactJS, TypeScript, MongoDB, Redis, Temporal, Ory Kratos, MinIO, OpenAI, vLLM, Python.",
                 participation: [
-                  "**Nền tảng LLM:** Xây dựng lớp provider LLM tập trung, định tuyến từng tính năng sang OpenAI, model của đối tác hoặc model vLLM tự host; đổi model theo từng tính năng mà không phải sửa business logic.",
-                  "**Chất lượng đầu ra:** Xây dựng bộ kiểm soát streaming phát hiện chữ Trung Quốc bị lẫn từ model Qwen tự host và sinh tiếp bằng assistant prefill (giảm tỷ lệ lỗi đến tay người dùng từ 10% đầu ra thô xuống 0 qua 150 lần chạy).",
+                  "**Nền tảng LLM:** Refactor và mở rộng lớp provider LLM tập trung của team, định tuyến từng tính năng sang OpenAI, model của đối tác hoặc model vLLM tự host; đổi model theo từng tính năng mà không phải sửa business logic.",
+                  "**Chất lượng đầu ra:** Xây dựng bộ kiểm soát streaming phát hiện chữ Trung Quốc bị lẫn từ model Qwen tự host và sinh tiếp bằng assistant prefill, để không ký tự nào đến tay người dùng.",
                   "**Đánh giá prompt:** Xây dựng bộ eval (bộ input chuẩn cố định + chấm điểm tự động) chạy trên prompt production, dùng để tìm và sửa lỗi lộ chỉ dẫn mà QC báo trong giáo án nhiều môn, gồm Toán và Ngữ văn.",
                   "**Sinh slide:** Xây dựng service Temporal chuyển PDF sách giáo khoa thành slide PowerPoint tiếng Việt cho nhiều môn, gồm Toán và Ngữ văn: các bước tách biệt có thể retry, truyền dữ liệu trung gian qua MinIO, cache hình dùng chung, webhook báo tiến độ và client Qwen tự host.",
                   "**Xác thực:** Sửa lỗi giáo viên bị đăng xuất giữa giờ dạy bằng phiên Ory Kratos trượt (sliding session), cấp lại token license K12 từ SSO; khi lỗi thì chặn truy cập để quyền đã bị thu hồi không tồn tại lâu hơn phiên.",
@@ -214,7 +214,7 @@
                   "Trợ lý học tập cho học sinh, kết hợp chat AI dùng RAG, lập trình kéo thả kiểu Scratch và huấn luyện model ML ngay trên trình duyệt.",
                 technologies: "ReactJS, ExpressJS, Python, MongoDB, MinIO, TensorFlow.js.",
                 participation: [
-                  "**Chat AI dùng RAG:** Xây dựng chatbot AI trọn vẹn (Express API + giao diện chat React): truy xuất tri thức từ kho tài liệu (RAG), trả lời dạng streaming từng token.",
+                  "**Chat AI & giọng nói:** Tích hợp chuyển giọng nói thành văn bản (STT) và văn bản thành giọng nói (TTS) vào chat AI, có timeout, thử lại và bộ lọc câu do model giọng nói tự bịa ra; xây dựng một phần giao diện chat React.",
                   "**Làm lại frontend:** Refactor nền tảng ứng dụng và luồng đăng nhập, chuẩn hoá các component dùng chung cho màn hình chat, camera và SCORM.",
                   "**Backend & tích hợp:** Xây dựng admin API cấu hình hạn mức theo gói và gửi kết quả học SCORM về LMS K12.",
                 ],

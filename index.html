@@ -186,7 +186,7 @@
           email: "shinestarbn1@gmail.com",
           dob: "21/02/2002",
         },
-        summary: `Fullstack Developer with 4 years of experience building AI-powered EdTech products, ERP and E-commerce systems. Currently building LLM applications for K-12 education: multi-provider LLM routing, self-hosted model integration, streaming output guards, prompt evaluation, and speech (STT/TTS) features. Experienced in integrating external platforms (K12, Pancake, TikTok Shop, Shopify), asynchronous workflows, and system performance optimization.`,
+        summary: `Fullstack Developer with 3.5+ years of experience building AI-powered EdTech products, ERP and E-commerce systems. Currently building LLM applications for K-12 education: multi-provider LLM routing, self-hosted model integration, streaming output guards, prompt evaluation, and speech (STT/TTS) features. Experienced in integrating external platforms (K12, Pancake, TikTok Shop, Shopify), asynchronous workflows, and system performance optimization.`,
         workExperience: [
           {
             jobTitle: "Full Stack Developer",
@@ -200,8 +200,8 @@
                 technologies:
                   "NestJS, ReactJS, TypeScript, MongoDB, Redis, Temporal, Ory Kratos, MinIO, OpenAI, vLLM, Python.",
                 participation: [
-                  "**LLM Platform:** Built a centralized LLM provider layer routing features across OpenAI, partner and self-hosted vLLM models, enabling per-feature model switching without changing business logic.",
-                  "**Output Quality:** Built a streaming guard that catches Chinese characters leaked by self-hosted Qwen and resumes generation via assistant prefill (reducing leaks that reach users from 10% of raw outputs to zero across 150 runs).",
+                  "**LLM Platform:** Refactored and extended the team's centralized LLM provider layer, routing features across OpenAI, partner and self-hosted vLLM models, enabling per-feature model switching without changing business logic.",
+                  "**Output Quality:** Built a streaming guard that catches Chinese characters leaked by self-hosted Qwen and resumes generation via assistant prefill, so none reach users.",
                   "**Prompt Evaluation:** Built an eval suite (frozen golden inputs + automated scorers) run against production prompts, used to find and fix instruction leaks reported by QC in lesson plans for several subjects, including Math and Literature.",
                   "**Slide Generation:** Built the Temporal service that turns textbook PDFs into Vietnamese PowerPoint decks for several subjects, including Math and Literature: isolated retryable stages, MinIO artifact passing, shared figure cache, progress webhooks and a self-hosted Qwen client.",
                   "**Authentication:** Fixed teachers being logged out mid-lesson by implementing sliding Ory Kratos sessions that re-issue the K12 license token from SSO, failing closed so revoked school roles cannot outlive the session.",
@@ -214,7 +214,7 @@
                   "Student learning companion combining a RAG-based AI chat, Scratch-like block programming and in-browser ML model training.",
                 technologies: "ReactJS, ExpressJS, Python, MongoDB, MinIO, TensorFlow.js.",
                 participation: [
-                  "**RAG AI Chat:** Built the AI chatbot end-to-end (Express API + React chat UI): retrieval-augmented generation over a document knowledge base with token-by-token streaming responses.",
+                  "**AI Chat & Speech:** Integrated speech-to-text and text-to-speech into the AI chat, with timeouts, retry and a filter for text the speech model makes up; built part of the React chat UI.",
                   "**Frontend Overhaul:** Refactored the app base and authentication flow, then standardized shared UI components across chat, camera and SCORM screens.",
                   "**Backend & Integration:** Built an admin API for config-driven package quotas and SCORM result reporting to the K12 LMS.",
                 ],
