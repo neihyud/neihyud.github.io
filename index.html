@@ -198,13 +198,12 @@
                 description:
                   "AI teaching assistant for K-12 teachers (lesson plans, slides, quizzes, English teaching practice), integrated with the K12 platform.",
                 technologies:
-                  "NestJS, ReactJS, TypeScript, MongoDB, Redis, Temporal, Ory Kratos, MinIO, OpenAI, vLLM, Python.",
+                  "NestJS, ReactJS, TypeScript, MongoDB, Redis, Temporal, MinIO, OpenAI, vLLM, Python.",
                 participation: [
                   "**LLM Platform:** Refactored and extended the team's centralized LLM provider layer, routing features across OpenAI, partner and self-hosted vLLM models, enabling per-feature model switching without changing business logic.",
                   "**Output Quality:** Built a streaming guard that catches Chinese characters leaked by self-hosted Qwen and resumes generation via assistant prefill, so none reach users.",
                   "**Prompt Evaluation:** Built an eval suite (frozen golden inputs + automated scorers) run against production prompts, used to find and fix instruction leaks reported by QC in lesson plans for several subjects, including Math and Literature.",
                   "**Slide Generation:** Built the Temporal service that turns textbook PDFs into Vietnamese PowerPoint decks for several subjects, including Math and Literature: isolated retryable stages, MinIO artifact passing, shared figure cache, progress webhooks and a self-hosted Qwen client.",
-                  "**Authentication:** Fixed teachers being logged out mid-lesson by implementing sliding Ory Kratos sessions that re-issue the K12 license token from SSO, failing closed so revoked school roles cannot outlive the session.",
                   "**English Teaching Practice:** Integrated speech-to-text (STT) and text-to-speech (TTS) services.",
                 ],
               },

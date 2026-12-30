@@ -198,13 +198,12 @@
                 description:
                   "Trợ lý AI cho giáo viên K-12 (giáo án, slide, đề trắc nghiệm, luyện dạy tiếng Anh), tích hợp với nền tảng K12.",
                 technologies:
-                  "NestJS, ReactJS, TypeScript, MongoDB, Redis, Temporal, Ory Kratos, MinIO, OpenAI, vLLM, Python.",
+                  "NestJS, ReactJS, TypeScript, MongoDB, Redis, Temporal, MinIO, OpenAI, vLLM, Python.",
                 participation: [
-                  "**Nền tảng LLM:** Refactor và mở rộng lớp provider LLM tập trung của team, định tuyến từng tính năng sang OpenAI, model của đối tác hoặc model vLLM tự host; đổi model theo từng tính năng mà không phải sửa business logic.",
+                  "**Nền tảng LLM:** Refactor và mở rộng lớp provider LLM tập trung của team, kết nối các tính năng với OpenAI, model của đối tác và model vLLM tự host; mỗi tính năng chọn được model riêng mà không phải sửa business logic.",
                   "**Chất lượng đầu ra:** Xây dựng bộ kiểm soát streaming phát hiện chữ Trung Quốc bị lẫn từ model Qwen tự host và sinh tiếp bằng assistant prefill, để không ký tự nào đến tay người dùng.",
                   "**Đánh giá prompt:** Xây dựng bộ eval (bộ input chuẩn cố định + chấm điểm tự động) chạy trên prompt production, dùng để tìm và sửa lỗi lộ chỉ dẫn mà QC báo trong giáo án nhiều môn, gồm Toán và Ngữ văn.",
                   "**Sinh slide:** Xây dựng service Temporal chuyển PDF sách giáo khoa thành slide PowerPoint tiếng Việt cho nhiều môn, gồm Toán và Ngữ văn: các bước tách biệt có thể retry, truyền dữ liệu trung gian qua MinIO, cache hình dùng chung, webhook báo tiến độ và client Qwen tự host.",
-                  "**Xác thực:** Sửa lỗi giáo viên bị đăng xuất giữa giờ dạy bằng phiên Ory Kratos trượt (sliding session), cấp lại token license K12 từ SSO; khi lỗi thì chặn truy cập để quyền đã bị thu hồi không tồn tại lâu hơn phiên.",
                   "**Luyện dạy tiếng Anh:** Tích hợp dịch vụ chuyển giọng nói thành văn bản (STT) và văn bản thành giọng nói (TTS).",
                 ],
               },
